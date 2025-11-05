@@ -1,0 +1,162 @@
+* {
+    margin: 0px;
+    font-family: arial;
+}
+
+nav {
+    background-color: ghostwhite;
+    width: 500px;
+    height: 180px;
+    margin-left: 250px;
+  /* align-self: center;
+    align-items: center; */
+}
+
+.nav-logo {
+    width: 450px;
+    height: 120px;
+    margin-left: 30px;
+    display: flex;
+    margin-top: 40px;
+    background-color: white;
+    gap: 7px;
+    /* flex-direction: column-reverse; */
+}
+
+.logo {
+    width: 100px;
+    height: 70px;
+}
+
+.m8 {
+    margin-top: 45px;
+}
+
+.backcollor {
+    background-color: ghostwhite;
+    width: 500px;
+    height: 130px;
+    display: flex;
+    margin-left: 250px;
+}
+
+.text {
+    background-color: white;
+    margin-left: 30px;
+    width: 350px;
+    height: 120px;
+}
+
+.g6 {
+    margin-left: 160px;
+    font-size: 12px;
+}
+
+.s3 {
+    margin-left: 50px;
+    width: 70px;
+    background-color: #000;
+    color: white;
+    cursor: pointer;
+    border-radius: 10px;
+    margin-bottom: 50px;
+}
+
+.border:hover {
+    transition: none;
+    background-color: gray;
+}
+
+.div-skills {
+    background-color: ghostwhite;
+    width: 500px;
+    height: 120px;
+    margin-left: 250px;
+    display: flex;
+}
+
+.skill {
+    background-color: white;
+    margin-left: 30px;
+    width: 350px;
+    height: 100px;
+    display: flex;
+    margin-top: 10px;
+}
+
+.u8 {
+    color: #000;
+    margin-left: 10px;
+}
+
+
+.vd4 {
+    margin-left: 5px;
+    background-color: #000;
+    color: white;
+    border-radius: 9px;
+    cursor: pointer;
+    margin-top: 45px;
+    /* display: flex; */
+    /* flex-direction: row-reverse; */
+}
+
+
+.div-Projects {
+      background-color:ghostwhite;
+      width: 500px; 
+    height: 120px;
+    margin-left: 250px;
+    display: flex;
+}
+
+
+.project {
+    background-color: white;
+    margin-left: 30px;
+    width: 350px;
+    height: 100px;
+    display: flex;
+    margin-top: 10px;
+}
+
+.m88{
+    margin-top: 50px;
+    width: 70px;
+    background-color: #000;
+    color: white;
+    font-size: 11px;
+    border-radius: 9px;
+}
+
+.bor:hover{
+       transition: none;
+       background-color: gold;
+}
+
+.div-concat{
+    background-color: ghostwhite;
+    width: 500px;
+    height: 140px;
+    margin-left: 250px;
+}
+
+.contcat{
+       background-color: white;
+       width: 150px;
+       height: 130px;
+       display: flex;
+       margin-left: 20px;
+}
+
+.s4{
+    width: 70px;
+    height: 20px;
+    margin-top: 10px;
+    margin-left: 10px;
+    cursor: pointer;
+}
+
+.m890{
+    
+}
